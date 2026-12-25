@@ -1,6 +1,6 @@
 {
   "about": "Analyst ratings found by web research for stocks that Yahoo Finance does not cover. Maintained by a weekly scheduled task; read by build_dashboard.py. n = number of analysts found (0 = searched, none found). rating: strong_buy | buy | hold | underperform | sell | null. Prices in INR. checked = date researched; asOf = date of the newest analyst view found.",
-  "updated": "2026-12-12",
+  "updated": "2026-12-26",
   "stocks": {
     "ALICON": {
       "checked": "2026-11-19",
@@ -279,27 +279,23 @@
       ]
     },
     "LUMAXTECH": {
-      "checked": "2026-11-19",
+      "checked": "2026-12-26",
       "n": 5,
       "rating": "strong_buy",
       "tMean": 2457,
-      "tLow": null,
-      "tHigh": null,
-      "asOf": "2026-11",
-      "brokers": "ICICI Direct, SBI Securities",
-      "note": "Five analysts cover the stock; Trendlyne's consensus target is about Rs 2,457, a little above the current price. S&P Global data from August showed 3 Strong Buy and 2 Buy with a lower Rs 2,035-2,560 range.",
+      "tLow": 2035,
+      "tHigh": 2909,
+      "asOf": "2026-10",
+      "brokers": "Joindre Capital, Anand Rathi, ICICI Direct",
+      "note": "S&P Global's 5 analysts are 4 Strong Buy and 1 Buy with an average target of about 2,457, now below the current price. The newest named report is Joindre Capital's Buy at 2,408 (Oct 2026).",
       "sources": [
-        {
-          "name": "Trendlyne",
-          "url": "https://trendlyne.com/equity/consensus-estimates/803/LUMAXTECH/lumax-auto-technologies-ltd/"
-        },
         {
           "name": "StockAnalysis (S&P Global)",
           "url": "https://stockanalysis.com/quote/nse/LUMAXTECH/forecast/"
         },
         {
-          "name": "Pulse (SBI Securities call)",
-          "url": "https://www.pulse.bot/investment-banking/news/brokers-call-lumax-auto-tech-buy-5bc36507-d5b6-42f8-a972-61836ced51b0"
+          "name": "Trendlyne research reports",
+          "url": "https://trendlyne.com/research-reports/stock/803/LUMAXTECH/lumax-auto-technologies-ltd/"
         }
       ]
     },
@@ -430,14 +426,14 @@
       ]
     },
     "GCSL": {
-      "checked": "2026-11-19",
+      "checked": "2026-12-26",
       "n": 0,
       "rating": null,
       "tMean": null,
       "tLow": null,
       "tHigh": null,
       "asOf": null,
-      "note": "No brokerage coverage turned up. Trendlyne lists no research reports, and Sharpely shows no active ratings or targets.",
+      "note": "Still no brokerage coverage. Sharpely shows no active ratings or targets, and Trendlyne lists no research reports (only a retail user poll).",
       "sources": [
         {
           "name": "Sharpely",
@@ -486,14 +482,14 @@
       ]
     },
     "SHREEJISPG": {
-      "checked": "2026-11-19",
+      "checked": "2026-12-26",
       "n": 0,
       "rating": null,
       "tMean": null,
       "tLow": null,
       "tHigh": null,
       "asOf": null,
-      "note": "The only research found was IPO notes from Aug 2025 (Hem Securities, Deven Choksey, Ventura), and none had price targets. Sharpely shows no active coverage.",
+      "note": "Still uncovered: the only research is Aug 2025 IPO notes (Hem Securities, Deven Choksey, Ventura) with no targets, and Sharpely reports no active recommendations or target estimates.",
       "sources": [
         {
           "name": "Trendlyne",
@@ -554,7 +550,7 @@
       ]
     },
     "AARTIPHARM": {
-      "checked": "2026-12-05",
+      "checked": "2026-12-26",
       "n": 1,
       "rating": "buy",
       "tMean": 1035,
@@ -562,7 +558,7 @@
       "tHigh": null,
       "asOf": "2026-11",
       "brokers": "ICICI Direct",
-      "note": "ICICI Direct went back to Buy with a 1,035 target in November 2026 (it had a Hold at 740 in May 2026), and the price is already a little above that target. HDFC Securities' December 2025 buy-on-dips call (814 base, 868 bull) has been exceeded and is not counted. Sharpely still shows the old 740 Hold.",
+      "note": "Only ICICI Direct is current: Buy with a 1,035 target from 1 Nov 2026, which the stock has already passed. HDFC Securities' December 2025 pick (814/868) is old and exceeded, and Sharpely still carries the stale 740 Hold.",
       "sources": [
         {
           "name": "Trendlyne research reports",
@@ -573,20 +569,20 @@
           "url": "https://sharpely.in/stocks/aartipharm/forecast"
         },
         {
-          "name": "Goodreturns (HDFC Securities pick)",
-          "url": "https://www.goodreturns.in/news/pharma-stock-to-watch-hdfc-s-pick-of-the-week-targets-rs-868-in-just-2-3-qtrs-buy-on-dips-1476558.html"
+          "name": "HDFC Securities pick of the week (Dec 2025)",
+          "url": "https://static.hdfcsec.com/research/reports/019b1bd8c5df7aa5adb6a20a9544718a.pdf"
         }
       ]
     },
     "AAYUSHBULL": {
-      "checked": "2026-11-19",
+      "checked": "2026-12-26",
       "n": 0,
       "rating": null,
       "tMean": null,
       "tLow": null,
       "tHigh": null,
       "asOf": null,
-      "note": "No analyst coverage was found. Simply Wall St says no analysts cover the stock, and Trendlyne lists no research reports.",
+      "note": "Still no analyst coverage: Trendlyne lists no research reports, and Simply Wall St showed no covering analysts at the last check.",
       "sources": [
         {
           "name": "Trendlyne",
@@ -659,7 +655,7 @@
       ]
     },
     "ANANDRATHI": {
-      "checked": "2026-12-05",
+      "checked": "2026-12-26",
       "n": 2,
       "rating": "sell",
       "tMean": 1580,
@@ -667,19 +663,15 @@
       "tHigh": 1630,
       "asOf": "2026-10",
       "brokers": "Motilal Oswal",
-      "note": "The S&P Global consensus of 2 analysts (Hold and Strong Sell) is Sell; MarketScreener labels it Underperform. Both targets are about 35% below the price. Motilal Oswal's latest note on Trendlyne (Apr 2026) was Neutral with Rs 3,100.",
+      "note": "S&P Global's 2-analyst consensus (one Hold, one Strong Sell) is Sell, and MarketScreener shows Underperform; both put the average target near Rs 1,580, about 36% under the price. Oddly, Motilal Oswal's latest note on Trendlyne (Apr 2026) was Neutral with a Rs 3,100 target, and no newer broker notes turned up.",
       "sources": [
         {
-          "name": "stockanalysis.com (S&P Global)",
+          "name": "StockAnalysis (S&P Global consensus)",
           "url": "https://stockanalysis.com/quote/nse/ANANDRATHI/forecast/"
         },
         {
           "name": "MarketScreener",
           "url": "https://in.marketscreener.com/quote/stock/ANAND-RATHI-WEALTH-LIMITE-130670782/consensus/"
-        },
-        {
-          "name": "TradingView",
-          "url": "https://in.tradingview.com/symbols/NSE-ANANDRATHI/forecast"
         },
         {
           "name": "Trendlyne research reports",
@@ -803,22 +795,27 @@
       ]
     },
     "ENGINERSIN": {
-      "checked": "2026-11-19",
+      "checked": "2026-12-26",
       "n": 6,
       "rating": "strong_buy",
       "tMean": 299,
       "tLow": 240,
       "tHigh": 373,
-      "asOf": "2026-10",
-      "note": "Six analysts, five at Strong Buy and one at Hold. The share price has since moved above the average target of about Rs 299, so upside to consensus is gone.",
+      "asOf": "2026-12",
+      "brokers": "Prabhudas Lilladhar",
+      "note": "The S&P Global consensus (6 analysts, 5 Strong Buy, 1 Hold, avg Rs 299) dates from October and sits below the current price. On 3 Dec 2026 Prabhudas Lilladhar downgraded to Accumulate with a Rs 328 target, which is also slightly below the current price.",
       "sources": [
         {
           "name": "StockAnalysis (S&P Global)",
           "url": "https://stockanalysis.com/quote/nse/ENGINERSIN/forecast/"
         },
         {
-          "name": "Trendlyne consensus",
-          "url": "https://trendlyne.com/equity/consensus-estimates/380/ENGINERSIN/engineers-india-ltd/"
+          "name": "Investing.com consensus",
+          "url": "https://in.investing.com/equities/engineers-india-consensus-estimates"
+        },
+        {
+          "name": "Prabhudas Lilladhar report (3 Dec 2026)",
+          "url": "https://plindia.com/ResReport/ENGR-3-12-26-PL.pdf"
         }
       ]
     },
@@ -847,15 +844,19 @@
       ]
     },
     "KRISHANA": {
-      "checked": "2026-11-19",
+      "checked": "2026-12-26",
       "n": 0,
       "rating": null,
       "tMean": null,
       "tLow": null,
       "tHigh": null,
       "asOf": null,
-      "note": "No broker research reports or price targets found; Trendlyne lists zero reports and Alpha Spread has no targets.",
+      "note": "Still no broker research or human analyst targets; TipRanks lists only AI-model forecasts, which are excluded.",
       "sources": [
+        {
+          "name": "TipRanks",
+          "url": "https://www.tipranks.com/stocks/in:krishana/forecast"
+        },
         {
           "name": "Trendlyne research reports",
           "url": "https://trendlyne.com/research-reports/post/KRISHANA/87779/krishana-phoschem-ltd"
@@ -867,22 +868,22 @@
       ]
     },
     "LMW": {
-      "checked": "2026-12-05",
+      "checked": "2026-12-26",
       "n": 2,
       "rating": "sell",
       "tMean": 13672,
       "tLow": 10265,
       "tHigh": 17079,
       "asOf": "2026-11",
-      "note": "Two analysts, one Hold and one Strong Sell, giving a Sell consensus. Even the highest target is below the current price.",
+      "note": "Still just two analysts, one Hold and one Strong Sell, so the consensus is Sell. Even the top target sits well below the current price after the stock's rise.",
       "sources": [
         {
-          "name": "stockanalysis.com (S&P Global)",
+          "name": "StockAnalysis (S&P Global)",
           "url": "https://stockanalysis.com/quote/nse/LMW/forecast/"
         },
         {
-          "name": "Sharpely",
-          "url": "https://sharpely.in/stocks/lmw/forecast"
+          "name": "TradingView",
+          "url": "https://in.tradingview.com/symbols/NSE-LMW/forecast"
         }
       ]
     },
@@ -1167,7 +1168,7 @@
       ]
     },
     "TCPLPACK": {
-      "checked": "2026-11-19",
+      "checked": "2026-12-26",
       "n": 1,
       "rating": "buy",
       "tMean": 5270,
@@ -1175,27 +1176,31 @@
       "tHigh": 5270,
       "asOf": "2026-11",
       "brokers": "InCred Equities",
-      "note": "InCred Equities kept an Add rating with a Rs 5,270 target in Nov 2026, citing new battery-related plans. Edelweiss's last Buy is from Nov 2024 and was too old to count.",
+      "note": "Only one current broker view: InCred Equities rated it Add with a Rs 5,270 target on 10 Nov 2026 after a strong Q2 FY27 beat and the planned battery-separator film venture. After the run to a 52-week high the target is only about 9% above the price; no consensus target appears on Trendlyne or Investing.com.",
       "sources": [
         {
-          "name": "Analytics Insight",
+          "name": "Analytics Insight (InCred Rs 5,270)",
           "url": "https://www.analyticsinsight.net/news/tcpl-packaging-shares-get-rs-5270-target-on-new-battery-plans"
         },
         {
-          "name": "Trendlyne",
-          "url": "https://trendlyne.com/research-reports/stock/2936/TCPLPACK/tcpl-packaging-ltd"
+          "name": "Trendlyne consensus",
+          "url": "https://trendlyne.com/equity/consensus-estimates/2936/TCPLPACK/tcpl-packaging-ltd/"
+        },
+        {
+          "name": "Investing.com consensus",
+          "url": "https://uk.investing.com/equities/tcpl-packaging-bo-consensus-estimates"
         }
       ]
     },
     "VSSL": {
-      "checked": "2026-11-19",
+      "checked": "2026-12-26",
       "n": 0,
       "rating": null,
       "tMean": null,
       "tLow": null,
       "tHigh": null,
       "asOf": null,
-      "note": "No current coverage: the latest broker call is Ventura's Buy at Rs 280 from Mar 2025, which is too old to count. Alpha Spread lists no targets.",
+      "note": "No current coverage. The newest broker call is still Ventura's Buy at 280 from Mar 2025, which is too old to count, and Alpha Spread showed no targets at the last check.",
       "sources": [
         {
           "name": "Trendlyne",
@@ -1252,38 +1257,46 @@
       ]
     },
     "AETHER": {
-      "checked": "2026-12-05",
+      "checked": "2026-12-26",
       "n": 7,
-      "rating": "buy",
-      "tMean": 1610,
+      "rating": "hold",
+      "tMean": 1703.14,
       "tLow": 1120,
-      "tHigh": 1980,
-      "asOf": "2026-11",
-      "note": "S&P Global consensus of 7 analysts is Buy but views are split (3 Strong Buy, 1 Buy, 1 Hold, 1 Sell, 1 Strong Sell). The average target of about Rs 1,610 sits well below the current price.",
+      "tHigh": 2108,
+      "asOf": "2026-12",
+      "note": "Investing.com now labels the 7-analyst consensus Neutral (3 Buy, 1 Hold, 2 Sell over the last 3 months); the earlier S&P Global tally on StockAnalysis read Buy but was badly split. The average target of about Rs 1,703 is roughly 18% below the current price.",
       "sources": [
         {
-          "name": "StockAnalysis",
+          "name": "Investing.com consensus",
+          "url": "https://in.investing.com/equities/aether-industries-consensus-estimates"
+        },
+        {
+          "name": "StockAnalysis (S&P Global)",
           "url": "https://stockanalysis.com/quote/nse/AETHER/forecast/"
         }
       ]
     },
     "AMIC": {
-      "checked": "2026-11-19",
+      "checked": "2026-12-26",
       "n": 0,
       "rating": null,
       "tMean": null,
       "tLow": null,
       "tHigh": null,
       "asOf": null,
-      "note": "No brokerage research reports or price targets were found for this BSE SME stock.",
+      "note": "This BSE SME stock still has no brokerage ratings or price targets on any site I checked.",
       "sources": [
         {
-          "name": "Sharpely",
-          "url": "https://sharpely.in/stocks/amic/forecast"
+          "name": "Investing.com consensus",
+          "url": "https://www.investing.com/equities/amic-forging-bo-consensus-estimates"
         },
         {
           "name": "Trendlyne",
           "url": "https://trendlyne.com/research-reports/stock/1804378/13570128/amic-forging-ltd/"
+        },
+        {
+          "name": "Sharpely",
+          "url": "https://sharpely.in/stocks/amic/forecast"
         }
       ]
     },
@@ -1692,23 +1705,19 @@
       ]
     },
     "PRIVISCL": {
-      "checked": "2026-12-05",
+      "checked": "2026-12-26",
       "n": 3,
       "rating": "buy",
-      "tMean": 4336.0,
+      "tMean": 4336,
       "tLow": 4288,
       "tHigh": 4400,
       "asOf": "2026-11",
       "brokers": "ICICI Direct, Minerva Capital Research, Motilal Oswal",
-      "note": "Three brokers have current Buy calls: ICICI Direct at 4320 (Nov 2026), Minerva at 4288 (Oct 2026) and Motilal Oswal at 4400 (Jul 2026). TradingView shows two analysts with a 3975.5 average.",
+      "note": "No new calls since the last check. Three brokers have Buy ratings: ICICI Direct 4320 (Nov 2026), Minerva 4288 (Oct 2026) and Motilal Oswal 4400 (Jul 2026), averaging about 5% above the price.",
       "sources": [
         {
           "name": "Trendlyne",
           "url": "https://trendlyne.com/research-reports/post/PRIVISCL/1723/privi-speciality-chemicals-ltd/"
-        },
-        {
-          "name": "TradingView",
-          "url": "https://in.tradingview.com/symbols/BSE-PRIVISCL/forecast"
         }
       ]
     },
@@ -1771,40 +1780,44 @@
       ]
     },
     "URBANCO": {
-      "checked": "2026-12-05",
+      "checked": "2026-12-26",
       "n": 9,
       "rating": "buy",
       "tMean": 157.89,
       "tLow": 96,
       "tHigh": 200,
       "asOf": "2026-10",
-      "brokers": "Emkay, Motilal Oswal, Ventura",
-      "note": "S&P Global consensus of 9 analysts: 3 Strong Buy, 3 Buy, 1 Hold, 1 Sell, 1 Strong Sell. The stock now trades above the average target. Emkay (Buy, Rs 200) and Motilal Oswal (Neutral, Rs 165) updated in Oct 2026.",
+      "brokers": "Emkay, Motilal Oswal, UBS",
+      "note": "S&P Global's 9 analysts lean Buy (3 Strong Buy, 3 Buy, 1 Hold, 2 Sell/Strong Sell), but Investing.com's October poll of 9 reads Neutral (3 Buy, 2 Hold, 4 Sell). After its December rally to record highs the stock sits at the top of the target range and well above the 158 average.",
       "sources": [
         {
-          "name": "stockanalysis.com (S&P Global)",
+          "name": "StockAnalysis (S&P Global)",
           "url": "https://stockanalysis.com/quote/nse/URBANCO/forecast/"
         },
         {
-          "name": "Trendlyne research reports",
-          "url": "https://trendlyne.com/research-reports/stock/3246538/URBANCO/urban-company-ltd"
+          "name": "Investing.com consensus",
+          "url": "https://in.investing.com/equities/urban-consensus-estimates"
         },
         {
-          "name": "TipRanks",
-          "url": "https://www.tipranks.com/stocks/in:urbanco/forecast"
+          "name": "Business Today (UBS call, Aug 2026)",
+          "url": "https://www.businesstoday.in/markets/stocks/story/urban-company-ubs-expects-32-cagr-for-ntv-growth-turns-bullish-550488-2026-08-21"
         }
       ]
     },
     "SYNCOMF": {
-      "checked": "2026-11-20",
+      "checked": "2026-12-26",
       "n": 0,
       "rating": null,
       "tMean": null,
       "tLow": null,
       "tHigh": null,
       "asOf": null,
-      "note": "No brokerage coverage found; Trendlyne has zero analyst reports and Alpha Spread shows no price targets.",
+      "note": "Still no brokerage coverage. Sharpely shows no active ratings or targets, and the earlier Trendlyne and Alpha Spread checks found none either.",
       "sources": [
+        {
+          "name": "Sharpely",
+          "url": "https://sharpely.in/stocks/syncomf/forecast"
+        },
         {
           "name": "Trendlyne research reports",
           "url": "https://trendlyne.com/research-reports/post/SYNCOMF/3028/syncom-formulation-india-ltd/"
@@ -1816,7 +1829,7 @@
       ]
     },
     "DIFFNKG": {
-      "checked": "2026-11-20",
+      "checked": "2026-12-26",
       "n": 1,
       "rating": "buy",
       "tMean": 510,
@@ -1824,7 +1837,7 @@
       "tHigh": null,
       "asOf": "2026-11",
       "brokers": "InCred Equities",
-      "note": "Only one broker view found: InCred Equities rated it Buy with a 510 target (25x FY28 EPS) in Nov 2026, about 14% above the current price. Trendlyne lists only 2024 IPO notes without targets.",
+      "note": "The only broker view is InCred Equities' Buy with a Rs 510 target (25x FY28 EPS) from 10 Nov 2026, about 3% above the current price. Trendlyne shows only 2024 IPO notes without targets.",
       "sources": [
         {
           "name": "InvestmentGuruIndia (InCred 510)",
@@ -1832,31 +1845,31 @@
         },
         {
           "name": "Trendlyne research reports",
-          "url": "https://trendlyne.com/research-reports/post/DIFFNKG/2674303/diffusion-engineers-ltd/"
+          "url": "https://trendlyne.com/research-reports/stock/2674303/DIFFNKG/diffusion-engineers-ltd/"
         }
       ]
     },
     "INDGN": {
-      "checked": "2026-11-20",
+      "checked": "2026-12-26",
       "n": 5,
       "rating": "buy",
-      "tMean": 696,
-      "tLow": 620,
-      "tHigh": 750,
-      "asOf": "2026-10",
-      "brokers": "ICICI Direct 750, Motilal Oswal 718, Axis 705, IDBI Capital 685, ICICI Securities 620",
-      "note": "Every current broker rates it Buy (Motilal Oswal upgraded from Neutral in Sep 2026); Trendlyne's consensus target is about 696, only about 6% above the current price. The older S&P Global figure (8 analysts, avg 638) has stale targets from May 2026.",
+      "tMean": 728.6,
+      "tLow": null,
+      "tHigh": null,
+      "asOf": "2026-11",
+      "brokers": "Motilal Oswal 805, ICICI Direct, Axis, IDBI Capital, ICICI Securities",
+      "note": "All five tracked brokers rate it Buy; Trendlyne's average target is now about 729 after Motilal Oswal lifted its target to 805 in late Nov 2026. That is only about 3% above the current price.",
       "sources": [
         {
-          "name": "Trendlyne research reports",
-          "url": "https://trendlyne.com/research-reports/stock/2242832/INDGN/indegene-ltd"
+          "name": "Trendlyne (IDBI Capital Q2FY27 review, consensus)",
+          "url": "https://trendlyne.com/posts/5920255/indegene-q2fy27-result-review"
         },
         {
-          "name": "Business Today (ICICI Direct, Axis)",
-          "url": "https://www.businesstoday.in/markets/stocks/story/indegene-nse-indgn-draws-fresh-brokerage-interest-5-shareholders-own-25-stake-hits-52-wk-high-558550-2026-09-29"
+          "name": "Business Today (MOFSL)",
+          "url": "https://www.businesstoday.in/markets/stocks/story/indegene-pharma-innovation-drug-launches-to-drive-outsourcing-opportunities-mofsl-reiterates-buy-569616-2026-11-26"
         },
         {
-          "name": "StockAnalysis (S&P Global consensus)",
+          "name": "StockAnalysis (S&P Global)",
           "url": "https://stockanalysis.com/quote/nse/INDGN/forecast/"
         }
       ]
@@ -1986,30 +1999,26 @@
       ]
     },
     "BLISSGVS": {
-      "checked": "2026-11-20",
+      "checked": "2026-12-26",
       "n": 0,
       "rating": null,
       "tMean": null,
       "tLow": null,
       "tHigh": null,
       "asOf": null,
-      "note": "No active analyst coverage found. Sharpely and Alpha Spread show no targets, and the only Trendlyne reports (Choice India, Joindre) date from 2018 and are stale.",
+      "note": "No current analyst coverage. Sharpely lists no active ratings, targets or estimates, and the only Trendlyne broker reports are from 2018.",
       "sources": [
         {
           "name": "Sharpely",
           "url": "https://sharpely.in/stocks/blissgvs/forecast"
         },
         {
-          "name": "Alpha Spread",
-          "url": "https://www.alphaspread.com/security/bse/506197/analyst-estimates"
-        },
-        {
           "name": "Trendlyne research reports",
           "url": "https://trendlyne.com/research-reports/post/BLISSGVS/204/bliss-gvs-pharma-ltd"
         },
         {
-          "name": "Trendlyne consensus",
-          "url": "https://trendlyne.com/equity/consensus-estimates/204/BLISSGVS/bliss-gvs-pharma-ltd"
+          "name": "Alpha Spread",
+          "url": "https://www.alphaspread.com/security/nse/blissgvs/analyst-estimates"
         }
       ]
     },
@@ -2314,31 +2323,27 @@
       ]
     },
     "STEELCAS": {
-      "checked": "2026-11-20",
+      "checked": "2026-12-26",
       "n": 1,
       "rating": "hold",
-      "tMean": null,
+      "tMean": 215,
       "tLow": null,
       "tHigh": null,
-      "asOf": null,
+      "asOf": "2025-11",
       "brokers": "Monarch Networth Capital (MNCL)",
-      "note": "MNCL is the only broker found. Its company update rates the stock Hold and implies about 4% downside, but the report itself could not be opened, so the target and exact date (probably the late-2025 2QFY26 update) are unconfirmed. Alpha Spread and Trendlyne show no consensus target.",
+      "note": "The only broker view is MNCL's Hold with a Rs 215 target (Oct/Nov 2025 2QFY26 update), set when the stock was at Rs 225. The shares have since risen to about Rs 364, so the target looks dated; Sharpely shows no active coverage.",
       "sources": [
-        {
-          "name": "MNCL Steelcast company update",
-          "url": "https://www.mnclgroup.com/steelcast-ltd-tariff-risk-weighs-on-near-term-growth-long-term-outlook-stable"
-        },
         {
           "name": "MNCL 2QFY26 update PDF",
           "url": "https://www.mnclgroup.com/storage/mncl-steelcast-ltd-2qfy26-company-update.pdf"
         },
         {
-          "name": "Alpha Spread",
-          "url": "https://www.alphaspread.com/security/nse/steelcas/analyst-estimates"
+          "name": "MNCL Steelcast company update",
+          "url": "https://www.mnclgroup.com/steelcast-ltd-tariff-risk-weighs-on-near-term-growth-long-term-outlook-stable"
         },
         {
-          "name": "Trendlyne research reports",
-          "url": "https://trendlyne.com/research-reports/stock/2641/STEELCAS/steel-cast-ltd"
+          "name": "Sharpely",
+          "url": "https://sharpely.in/stocks/steelcas/forecast"
         }
       ]
     },
@@ -2388,15 +2393,19 @@
       ]
     },
     "INOXINDIA": {
-      "checked": "2026-12-05",
+      "checked": "2026-12-26",
       "n": 3,
       "rating": "strong_buy",
       "tMean": 2270,
       "tLow": 2065,
       "tHigh": 2500,
       "asOf": "2026-11",
-      "note": "S&P Global consensus of 3 analysts (2 Strong Buy, 1 Buy) with an average target of about Rs 2,270, roughly in line with the current price.",
+      "note": "Trendlyne still shows 3 analysts with a consensus target of Rs 2,270, which is well below the current price of about Rs 2,687. The rating mix (2 Strong Buy, 1 Buy) and the low/high range carry over from the earlier S&P Global data.",
       "sources": [
+        {
+          "name": "Trendlyne consensus",
+          "url": "https://trendlyne.com/equity/consensus-estimates/1830843/INOXINDIA/inox-india-ltd/"
+        },
         {
           "name": "StockAnalysis",
           "url": "https://stockanalysis.com/quote/nse/INOXINDIA/forecast/"
@@ -2591,43 +2600,47 @@
       ]
     },
     "JYOTICNC": {
-      "checked": "2026-12-05",
+      "checked": "2026-12-26",
       "n": 4,
       "rating": "strong_buy",
-      "tMean": 1058,
+      "tMean": 1130,
       "tLow": 840,
       "tHigh": 1275,
-      "asOf": "2026-10",
-      "note": "S&P Global consensus of 4 analysts (3 Strong Buy, 1 Buy) with an average target of about Rs 1,058, slightly below the current price.",
+      "asOf": "2026-11",
+      "note": "S&P Global consensus of 4 analysts (3 Strong Buy, 1 Buy) now averages about Rs 1,130, slightly below the current price. Sharpely's October snapshot showed 6 analysts, all Buy or Strong Buy, averaging Rs 1,100.",
       "sources": [
         {
-          "name": "StockAnalysis",
-          "url": "https://stockanalysis.com/quote/nse/JYOTICNC/forecast/"
+          "name": "StockAnalysis (S&P Global)",
+          "url": "https://stockanalysis.com/quote/bom/544081/forecast/"
+        },
+        {
+          "name": "Sharpely",
+          "url": "https://sharpely.in/stocks/jyoticnc/forecast"
         }
       ]
     },
     "LENSKART": {
-      "checked": "2026-11-20",
+      "checked": "2026-12-26",
       "n": 25,
       "rating": "buy",
-      "tMean": 773.76,
+      "tMean": 769.72,
       "tLow": 503,
       "tHigh": 888,
-      "asOf": "2026-11",
-      "brokers": "Nomura, Equirus, HSBC, Jefferies, CLSA, Macquarie, Citi, Goldman Sachs, Morgan Stanley",
-      "note": "21 of 25 analysts rate it Buy or Strong Buy, and many raised targets after strong Q2 FY27 results (Nomura 888, Jefferies 780, CLSA 773). Citi stays Neutral at 700 and two analysts rate it Sell.",
+      "asOf": "2026-12",
+      "brokers": "Nomura, Jefferies, CLSA, HSBC, Citi, Goldman Sachs, Morgan Stanley, J.P. Morgan",
+      "note": "MarketScreener's 25-analyst consensus is Buy, with an average target of about Rs 770, a little above the current price. Most brokers are positive and Nomura is the high at Rs 888. The low/high range comes from the November check.",
       "sources": [
+        {
+          "name": "MarketScreener",
+          "url": "https://in.marketscreener.com/quote/stock/LENSKART-SOLUTIONS-LIMITE-198299454/"
+        },
         {
           "name": "Sharpely forecast",
           "url": "https://sharpely.in/stocks/lenskart/forecast"
         },
         {
-          "name": "Inc42 - post-Q2 broker targets",
-          "url": "https://inc42.com/buzz/lenskart-shares-jump-11-to-all-time-high-after-q2-profit-more-than-doubles/"
-        },
-        {
-          "name": "MarketScreener",
-          "url": "https://in.marketscreener.com/quote/stock/LENSKART-SOLUTIONS-LIMITE-198299454/"
+          "name": "StockAnalysis (S&P Global)",
+          "url": "https://stockanalysis.com/quote/nse/LENSKART/forecast/"
         }
       ]
     },
@@ -2877,27 +2890,23 @@
       ]
     },
     "KPRMILL": {
-      "checked": "2026-11-27",
+      "checked": "2026-12-26",
       "n": 13,
       "rating": "buy",
-      "tMean": 1276.85,
+      "tMean": 1282.15,
       "tLow": 1021,
-      "tHigh": 1400,
-      "asOf": "2026-11",
+      "tHigh": 1453,
+      "asOf": "2026-12",
       "brokers": "ICICI Direct, Motilal Oswal, JM Financial, PL Capital",
-      "note": "Investing.com consensus has 13 analysts (11 Buy, 2 Hold) with an average target near 1277. ICICI Direct lifted its target to 1400 on 12 Nov 2026, while Motilal Oswal rates it Neutral at 1200.",
+      "note": "Investing.com's consensus has 13 analysts (11 Buy, 2 Hold) averaging about Rs 1,282, only slightly above the current price. The newest named call on Trendlyne is ICICI Direct's Buy at Rs 1,400 from Nov 2026, and Motilal Oswal remains Neutral.",
       "sources": [
         {
           "name": "Investing.com consensus",
-          "url": "https://in.investing.com/equities/kpr-mill-ltd-consensus-estimates"
+          "url": "https://uk.investing.com/equities/kpr-mill-ltd-consensus-estimates"
         },
         {
           "name": "Trendlyne research reports",
           "url": "https://trendlyne.com/research-reports/post/KPRMILL/764/kpr-mill-ltd/"
-        },
-        {
-          "name": "PL Capital report",
-          "url": "https://plindia.com/ResReport/KPR-29-10-26-PL.pdf"
         }
       ]
     },
@@ -3020,7 +3029,7 @@
       ]
     },
     "DYNAMATECH": {
-      "checked": "2026-11-27",
+      "checked": "2026-12-26",
       "n": 2,
       "rating": "hold",
       "tMean": 13227.5,
@@ -3028,44 +3037,40 @@
       "tHigh": 15340,
       "asOf": "2026-11",
       "brokers": "ICICI Securities, ICICI Direct",
-      "note": "Only two current views, and they clash: ICICI Securities Sell at 11115 (Nov 2026) and ICICI Direct Buy at 15340 (Sep 2026). Recorded as Hold with the simple average.",
+      "note": "Coverage is still just two opposing views: ICICI Securities rates it Sell with an Rs 11,115 target (Nov 2026), and ICICI Direct rates it Buy with an Rs 15,340 target (Sep 2026). Recorded as Hold using the simple average, and the stock trades near the top of that range.",
       "sources": [
-        {
-          "name": "Trendlyne research reports",
-          "url": "https://trendlyne.com/research-reports/stock/351/DYNAMATECH/dynamatic-technologies-ltd"
-        },
         {
           "name": "Investing.com consensus",
           "url": "https://in.investing.com/equities/dynamatic-technologies-consensus-estimates"
         },
         {
+          "name": "DSIJ - ICICI Direct report (29 Sep 2026)",
+          "url": "https://insights.dsij.in/markets/reports/report-details/dynamatic-technologies-ltd/45607"
+        },
+        {
           "name": "TradingView",
-          "url": "https://in.tradingview.com/symbols/NSE-DYNAMATECH/forecast"
+          "url": "https://in.tradingview.com/symbols/NSE-DYNAMATECH/forecast/"
         }
       ]
     },
     "GLAND": {
-      "checked": "2026-11-27",
+      "checked": "2026-12-26",
       "n": 14,
       "rating": "buy",
       "tMean": 3271.07,
       "tLow": 2180,
       "tHigh": 3920,
-      "asOf": "2026-11",
+      "asOf": "2026-12",
       "brokers": "Axis Direct, Motilal Oswal, ICICI Direct, Nomura, Jefferies, Goldman Sachs",
-      "note": "Investing.com shows 14 analysts (10 Buy, 4 Sell) with an average target slightly below the current price. TradingView has a similar average (3269) from 16 analysts but labels the consensus Neutral.",
+      "note": "Investing.com's figures haven't changed: 14 analysts (10 Buy, 4 Sell), consensus Buy, and an average target about 3% below the current price. Views are spread widely, from Rs 2,180 to Rs 3,920.",
       "sources": [
         {
           "name": "Investing.com consensus",
-          "url": "https://ca.investing.com/equities/gland-pharma-consensus-estimates"
+          "url": "https://ng.investing.com/equities/gland-pharma-consensus-estimates"
         },
         {
           "name": "TradingView",
           "url": "https://www.tradingview.com/symbols/NSE-GLAND/forecast"
-        },
-        {
-          "name": "InvestmentGuruIndia (Axis Direct TP 3890)",
-          "url": "https://investmentguruindia.com/newsdetail/buy-gland-pharma-ltd-for-target-rs-3-890-by-axis-direct912665"
         }
       ]
     },
@@ -3195,31 +3200,23 @@
       ]
     },
     "ACUTAAS": {
-      "checked": "2026-11-27",
-      "n": 9,
+      "checked": "2026-12-26",
+      "n": 10,
       "rating": "buy",
-      "tMean": 3744,
+      "tMean": 4045,
       "tLow": null,
       "tHigh": null,
       "asOf": "2026-11",
       "brokers": "PL Capital, HDFC Securities, JM Financial, Kotak",
-      "note": "The 9-analyst consensus sits about 8% below the price after the post-Q2 rally. Views are split, from HDFC Securities Sell at 2210 to PL Capital Buy at 4693.",
+      "note": "Trendlyne's consensus has risen to about 4045 from 10 analysts, still roughly 11% under the current price. Most brokers rate it Buy, but HDFC Securities has a Sell, so views remain split.",
       "sources": [
         {
           "name": "Trendlyne consensus",
           "url": "https://trendlyne.com/equity/consensus-estimates/644637/ACUTAAS/acutaas-chemicals-ltd/"
         },
         {
-          "name": "StockAnalysis",
+          "name": "StockAnalysis (S&P Global)",
           "url": "https://stockanalysis.com/quote/nse/ACUTAAS/forecast/"
-        },
-        {
-          "name": "PL Capital",
-          "url": "https://www.plindia.com/pl-research/acutaas-chemicals-acutaas-in-q2fy27-result-update-long-term-growth-outlook-intact-buy/"
-        },
-        {
-          "name": "HDFC Securities",
-          "url": "https://www.hdfcsec.com/hsl.docs//Acutaas - Update - Sep26 - HSIE-202609211504107364255.pdf?t=280920262213361336"
         }
       ]
     },
@@ -3273,26 +3270,22 @@
       ]
     },
     "FLUOROCHEM": {
-      "checked": "2026-11-27",
+      "checked": "2026-12-26",
       "n": 17,
       "rating": "buy",
-      "tMean": 4869,
+      "tMean": 5062,
       "tLow": 3000,
       "tHigh": 5800,
       "asOf": "2026-11",
       "brokers": "ICICI Securities, ICICI Direct, Deven Choksey, Prabhudas Lilladher",
-      "note": "17 analysts, mixed but leaning Buy (3 are Sell or Strong Sell). The average target is close to the current price.",
+      "note": "Trendlyne's 17-analyst consensus target is now about 5,062, below the current price. S&P Global's October breakdown leans Buy (8 Strong Buy, 4 Buy, 2 Hold, 3 Sell/Strong Sell) with targets from 3,000 to 5,800.",
       "sources": [
         {
           "name": "Trendlyne consensus",
           "url": "https://trendlyne.com/equity/consensus-estimates/169265/FLUOROCHEM/gujarat-fluorochemicals-ltd/"
         },
         {
-          "name": "Trendlyne reports",
-          "url": "https://trendlyne.com/research-reports/stock/169265/FLUOROCHEM/gujarat-fluorochemicals-ltd"
-        },
-        {
-          "name": "StockAnalysis",
+          "name": "StockAnalysis (S&P Global)",
           "url": "https://stockanalysis.com/quote/nse/FLUOROCHEM/forecast/"
         }
       ]
@@ -3726,18 +3719,23 @@
       ]
     },
     "APLLTD": {
-      "checked": "2026-12-05",
+      "checked": "2026-12-26",
       "n": 10,
       "rating": "buy",
       "tMean": 1076,
       "tLow": 895,
       "tHigh": 1272,
-      "asOf": "2026-11",
-      "note": "S&P Global consensus of 10 analysts is Buy (5 Strong Buy, 1 Buy, 3 Hold, 1 Strong Sell). Average target of about Rs 1,076 is only slightly above the current price.",
+      "asOf": "2026-12",
+      "brokers": "ICICI Securities, BOB Capital Markets, Motilal Oswal, Deven Choksey",
+      "note": "S&P Global consensus (10 analysts, Nov 2026) is Buy with an average target near Rs 1,076, about 8% below the current price. Newer December notes are more bullish: ICICI Securities Buy at Rs 1,300 and BOB Capital Markets Buy at Rs 1,318, so the consensus target likely lags.",
       "sources": [
         {
-          "name": "StockAnalysis",
+          "name": "StockAnalysis (S&P Global consensus)",
           "url": "https://stockanalysis.com/quote/nse/APLLTD/forecast/"
+        },
+        {
+          "name": "Trendlyne",
+          "url": "https://trendlyne.com/research-reports/stock/92/APLLTD/alembic-pharmaceuticals-ltd/"
         }
       ]
     },
@@ -3762,19 +3760,35 @@
       ]
     },
     "BELRISE": {
-      "checked": "2026-12-05",
+      "checked": "2026-12-26",
       "n": 6,
       "rating": "strong_buy",
-      "tMean": 265,
-      "tLow": 249,
-      "tHigh": 285,
-      "asOf": "2026-08",
-      "brokers": "Jefferies, JM Financial, Investec",
-      "note": "S&P Global consensus of 6 analysts is unanimous Strong Buy with an average target of Rs 265. Latest named move is Jefferies raising its target to Rs 280 in Aug 2026.",
+      "tMean": 268.67,
+      "tLow": 245,
+      "tHigh": 294,
+      "asOf": "2026-12",
+      "brokers": "JM Financial, Jefferies, Investec",
+      "note": "Sharpely and MarketScreener both show 6 analysts averaging about Rs 269, with every rating on the buy side (4 Strong Buy, 2 Buy). On 21 Dec 2026, after the Aercal deal, JM Financial kept Buy and raised its target to Rs 315 from 294. The published average has not caught up with that raise and sits below the current price; Alpha Spread lists 8 analysts averaging about Rs 276.",
       "sources": [
         {
-          "name": "StockAnalysis",
-          "url": "https://stockanalysis.com/quote/nse/BELRISE/forecast/"
+          "name": "Sharpely",
+          "url": "https://sharpely.in/stocks/belrise/forecast"
+        },
+        {
+          "name": "MarketScreener",
+          "url": "https://in.marketscreener.com/quote/stock/BELRISE-INDUSTRIES-LIMITE-189103409/"
+        },
+        {
+          "name": "Business Today (JM Financial, Dec 2026)",
+          "url": "https://www.businesstoday.in/markets/stocks/story/belrise-shares-rally-13-aercal-acquisition-boosts-aerospace-ambitions-says-jm-financial-574625-2026-12-21"
+        },
+        {
+          "name": "Alpha Spread analyst estimates",
+          "url": "https://www.alphaspread.com/security/nse/belrise/analyst-estimates"
+        },
+        {
+          "name": "TipRanks",
+          "url": "https://www.tipranks.com/stocks/IN:BELRISE/forecast"
         }
       ]
     },
@@ -3795,27 +3809,27 @@
       ]
     },
     "LAURUSLABS": {
-      "checked": "2026-12-05",
+      "checked": "2026-12-26",
       "n": 12,
-      "rating": "hold",
-      "tMean": 2281.17,
+      "rating": "buy",
+      "tMean": 2481.58,
       "tLow": 1400,
-      "tHigh": 2830,
-      "asOf": "2026-11",
-      "brokers": "Jefferies, ICICI Direct, Motilal Oswal, Deven Choksey, BOB Capital Markets",
-      "note": "TradingView shows 12 analysts with a Neutral consensus; average target sits below the current price after a strong rally. StockAnalysis (S&P, 15 analysts, targets as of Jul 2026) also says Hold at a lower ~1703 average; newest note is ICICI Direct Buy 2550 (Nov 2026).",
+      "tHigh": 3350,
+      "asOf": "2026-12",
+      "brokers": "Jefferies 3350, ICICI Direct, Motilal Oswal, Deven Choksey, BOB Capital Markets",
+      "note": "TradingView's 12-analyst consensus has moved up to Buy after Jefferies upgraded on 22 Dec 2026, raising its target to 3350 from 2100. The average target of about 2482 is still roughly 15% below the current price.",
       "sources": [
         {
           "name": "TradingView",
           "url": "https://in.tradingview.com/symbols/NSE-LAURUSLABS/forecast"
         },
         {
-          "name": "StockAnalysis (S&P Global consensus)",
-          "url": "https://stockanalysis.com/quote/nse/LAURUSLABS/forecast/"
+          "name": "Business Today (Jefferies)",
+          "url": "https://www.businesstoday.in/markets/stocks/story/laurus-labs-shares-jump-5-why-jefferies-raises-target-price-on-multibagger-stock-by-60-574873-2026-12-22"
         },
         {
-          "name": "Trendlyne",
-          "url": "https://trendlyne.com/research-reports/stock/4984/LAURUSLABS/laurus-labs-ltd"
+          "name": "StockAnalysis (S&P Global)",
+          "url": "https://stockanalysis.com/quote/nse/LAURUSLABS/forecast/"
         }
       ]
     },
@@ -3937,28 +3951,28 @@
       ]
     },
     "SYRMA": {
-      "checked": "2026-12-05",
+      "checked": "2026-12-26",
       "n": 26,
       "rating": "buy",
-      "tMean": 1677,
-      "tLow": 940,
-      "tHigh": 2156,
-      "asOf": "2026-10",
+      "tMean": 1795,
+      "tLow": null,
+      "tHigh": null,
+      "asOf": "2026-12",
       "brokers": "J.P. Morgan, Jefferies, Prabhudas Lilladher, Emkay, ICICI Direct, BOB Capital Markets, Motilal Oswal",
-      "note": "S&P consensus (26 analysts, mostly Strong Buy, 2 Sell) is Buy, but its targets date from Sep 2026. Post-Q2 notes in Nov 2026 (Emkay, ICICI Direct, BOB Caps, Motilal Oswal) are all Buy at 1,780-2,100, and Trendlyne's consensus is ~1,790.",
+      "note": "Trendlyne's consensus of 26 analysts (Dec 2026) puts the target near Rs 1,795, about 7% above the price. S&P Global also rates it Buy (mostly Strong Buy, 2 Sell), but its Rs 1,677 average (range 940-2,156) dates from Sep 2026, before the post-Q2 upgrades.",
       "sources": [
+        {
+          "name": "Trendlyne consensus",
+          "url": "https://trendlyne.com/equity/consensus-estimates/995074/SYRMA/syrma-sgs-technology-ltd"
+        },
         {
           "name": "StockAnalysis (S&P Global consensus)",
           "url": "https://stockanalysis.com/quote/nse/SYRMA/forecast/"
-        },
-        {
-          "name": "Trendlyne",
-          "url": "https://trendlyne.com/research-reports/stock/995074/SYRMA/syrma-sgs-technology-ltd"
         }
       ]
     },
     "AEGISVOPAK": {
-      "checked": "2026-12-05",
+      "checked": "2026-12-26",
       "n": 3,
       "rating": "buy",
       "tMean": 332.33,
@@ -3966,19 +3980,23 @@
       "tHigh": 380,
       "asOf": "2026-11",
       "brokers": "Prabhudas Lilladher, Jefferies",
-      "note": "The S&P Global consensus has 3 analysts (2 Strong Buy, 1 Hold) with an average target of about 332. Prabhudas Lilladher repeated Buy with a 323 target on 5 Nov 2026.",
+      "note": "These figures carry over from the last check: an S&P Global consensus of 3 analysts (2 Strong Buy, 1 Hold) averaging about Rs 332, with PL repeating Buy in Nov 2026. I could not re-load that page this time. Alpha Spread now lists 7 analysts averaging about Rs 329, and TipRanks lists only AI-model entries, which I ignored.",
       "sources": [
         {
           "name": "StockAnalysis (S&P Global)",
           "url": "https://stockanalysis.com/quote/nse/AEGISVOPAK/forecast/"
         },
         {
-          "name": "PL India report Nov 2026",
-          "url": "https://plindia.com/ResReport/AEGISVOP-5-11-26-PL.pdf"
+          "name": "Sharpely",
+          "url": "https://sharpely.in/stocks/aegisvopak/forecast"
         },
         {
-          "name": "Trendlyne research reports",
-          "url": "https://trendlyne.com/research-reports/stock/3113228/AEGISVOPAK/aegis-vopak-terminals-ltd/"
+          "name": "Alpha Spread analyst estimates",
+          "url": "https://www.alphaspread.com/security/nse/aegisvopak/analyst-estimates"
+        },
+        {
+          "name": "PL India report Nov 2026",
+          "url": "https://plindia.com/ResReport/AEGISVOP-5-11-26-PL.pdf"
         }
       ]
     },
@@ -4003,23 +4021,23 @@
       ]
     },
     "ANTHEM": {
-      "checked": "2026-12-05",
-      "n": 8,
+      "checked": "2026-12-26",
+      "n": 9,
       "rating": "buy",
-      "tMean": 997.71,
-      "tLow": 900,
-      "tHigh": 1063,
-      "asOf": "2026-11",
+      "tMean": 1050.6,
+      "tLow": 909,
+      "tHigh": 1116.15,
+      "asOf": "2026-12",
       "brokers": "Prabhudas Lilladher, J.P. Morgan, Jefferies, Nomura",
-      "note": "All 8 analysts are positive (5 Strong Buy, 3 Buy). Sharpely's updated average of about 998 is now slightly below the share price. StockAnalysis's older figure is 920. PL raised its target to 1,050 with a Buy on 4 Nov 2026.",
+      "note": "Alpha Spread now shows 9 analysts averaging about Rs 1,051, roughly 2% below the share price. Ratings were all positive at the last check (Sharpely, early Dec); Sharpely could not be re-opened this time.",
       "sources": [
+        {
+          "name": "Alpha Spread analyst estimates",
+          "url": "https://www.alphaspread.com/security/nse/anthem/analyst-estimates"
+        },
         {
           "name": "Sharpely",
           "url": "https://sharpely.in/stocks/anthem/forecast"
-        },
-        {
-          "name": "StockAnalysis (S&P Global)",
-          "url": "https://stockanalysis.com/quote/nse/ANTHEM/forecast/"
         },
         {
           "name": "PL India report Nov 2026",
@@ -4310,15 +4328,19 @@
       ]
     },
     "AEGISLOG": {
-      "checked": "2026-12-05",
-      "n": 5,
+      "checked": "2026-12-26",
+      "n": 6,
       "rating": "buy",
-      "tMean": 1330.8,
-      "tLow": 988,
-      "tHigh": 1670,
-      "asOf": "2026-09",
-      "note": "MarketScreener shows an Outperform consensus from 5 analysts, with a page snapshot from late September 2026. The average target is now slightly below the current price.",
+      "tMean": 1473.17,
+      "tLow": 910,
+      "tHigh": 1865,
+      "asOf": "2026-12",
+      "note": "Investing.com's 3-month consensus has 6 analysts (4 Buy, 1 Hold, 1 Sell) averaging about Rs 1,473, around 7% below the current price. Last time, MarketScreener showed 5 analysts averaging about Rs 1,331; I could not re-load that page this run.",
       "sources": [
+        {
+          "name": "Investing.com consensus",
+          "url": "https://ca.investing.com/equities/aegis-logistics-ltd-consensus-estimates"
+        },
         {
           "name": "MarketScreener",
           "url": "https://in.marketscreener.com/quote/stock/AEGIS-LOGISTICS-LIMITED-34067646/consensus/"
@@ -5219,6 +5241,735 @@
         {
           "name": "Sharpely forecast",
           "url": "https://sharpely.in/stocks/sbcl/forecast"
+        }
+      ]
+    },
+    "NRAIL": {
+      "checked": "2026-12-26",
+      "n": 0,
+      "rating": null,
+      "tMean": null,
+      "tLow": null,
+      "tHigh": null,
+      "asOf": null,
+      "note": "No current broker coverage found. The only research call on record is a Prabhudas Lilladher Buy at 465 from Feb 2019, far too old to count; TipRanks shows zero human analysts (only AI-model entries, ignored) and Alpha Spread lists no targets.",
+      "sources": [
+        {
+          "name": "Trendlyne",
+          "url": "https://trendlyne.com/research-reports/stock/2733/NRAIL/n-r-agarwal-industries-ltd"
+        },
+        {
+          "name": "TipRanks",
+          "url": "https://www.tipranks.com/stocks/in:nrail/forecast"
+        },
+        {
+          "name": "Alpha Spread",
+          "url": "https://www.alphaspread.com/security/nse/nrail/analyst-estimates"
+        }
+      ]
+    },
+    "CENTUM": {
+      "checked": "2026-12-26",
+      "n": 3,
+      "rating": "strong_buy",
+      "tMean": 5550,
+      "tLow": 5150,
+      "tHigh": 6000,
+      "asOf": "2026-11",
+      "brokers": "ICICI Direct 5900",
+      "note": "S&P Global counts three analysts with a Strong Buy consensus and a 5550 average, only about 4% above the price after a sharp run-up. The newest named call is ICICI Direct's Buy at 5900 (Sep 2026).",
+      "sources": [
+        {
+          "name": "StockAnalysis (S&P Global)",
+          "url": "https://stockanalysis.com/quote/nse/CENTUM/forecast/"
+        },
+        {
+          "name": "Trendlyne",
+          "url": "https://trendlyne.com/research-reports/stock/251/CENTUM/centum-electronics-ltd/"
+        }
+      ]
+    },
+    "KMEW": {
+      "checked": "2026-12-26",
+      "n": 0,
+      "rating": null,
+      "tMean": null,
+      "tLow": null,
+      "tHigh": null,
+      "asOf": null,
+      "note": "No active broker coverage. Sharpely says there are no active recommendations, and Trendlyne lists no reports. Alpha Spread still shows leftover targets of about 505-525 with no ratings or dates, and they look stale.",
+      "sources": [
+        {
+          "name": "Sharpely",
+          "url": "https://sharpely.in/stocks/kmew/forecast"
+        },
+        {
+          "name": "Trendlyne",
+          "url": "https://trendlyne.com/research-reports/post/KMEW/445358/knowledge-marine-engineering-works-ltd/"
+        },
+        {
+          "name": "Alpha Spread",
+          "url": "https://www.alphaspread.com/security/bse/543273/analyst-estimates"
+        }
+      ]
+    },
+    "RBLBANK": {
+      "checked": "2026-12-26",
+      "n": 23,
+      "rating": "hold",
+      "tMean": 423.26,
+      "tLow": 300,
+      "tHigh": 505,
+      "asOf": "2026-10",
+      "brokers": "Citi, Nuvama, Systematix, MOFSL, ICICI Securities, Investec, Morgan Stanley, Axis, Goldman Sachs, CLSA, Dolat",
+      "note": "TradingView's 23-analyst consensus is Neutral, with an average near the current price. After Q2 (Oct 2026), brokers split sharply: Citi, Nuvama, Systematix and MOFSL are Buy (485-505), while Goldman Sachs, CLSA, Dolat and Axis are Sell or Reduce (310-400).",
+      "sources": [
+        {
+          "name": "TradingView",
+          "url": "https://in.tradingview.com/symbols/NSE-RBLBANK/forecast"
+        },
+        {
+          "name": "Business Today",
+          "url": "https://www.businesstoday.in/markets/stocks/story/rbl-bank-shares-q2-beat-yet-goldman-sachs-says-sell-clsa-citi-morgan-stanley-targets-561148-2026-10-13"
+        }
+      ]
+    },
+    "SMSPHARMA": {
+      "checked": "2026-12-26",
+      "n": 1,
+      "rating": "buy",
+      "tMean": 382,
+      "tLow": null,
+      "tHigh": null,
+      "asOf": null,
+      "note": "Sharpely lists a single analyst with a Buy rating and a Rs 382 target, about 25% below the current price. The page gives no date, so this view may be old. Trendlyne's only recent item is an unrated Edelweiss plant-visit note from Mar 2025.",
+      "sources": [
+        {
+          "name": "Sharpely",
+          "url": "https://sharpely.in/stocks/smspharma/forecast"
+        },
+        {
+          "name": "Trendlyne research reports",
+          "url": "https://trendlyne.com/research-reports/stock/1259/SMSPHARMA/sms-pharmaceuticals-ltd"
+        },
+        {
+          "name": "Trendlyne consensus",
+          "url": "https://trendlyne.com/equity/consensus-estimates/1259/SMSPHARMA/sms-pharmaceuticals-ltd"
+        }
+      ]
+    },
+    "DBOL": {
+      "checked": "2026-12-26",
+      "n": 0,
+      "rating": null,
+      "tMean": null,
+      "tLow": null,
+      "tHigh": null,
+      "asOf": null,
+      "note": "No brokerage coverage was found. Sharpely shows no active estimates, and Trendlyne lists no research reports, only a user poll, which I ignored.",
+      "sources": [
+        {
+          "name": "Sharpely",
+          "url": "https://sharpely.in/stocks/dbol/forecast"
+        },
+        {
+          "name": "Trendlyne",
+          "url": "https://trendlyne.com/research-reports/post/DBOL/1034034/dhampur-bio-organics-ltd/"
+        }
+      ]
+    },
+    "MBAPL": {
+      "checked": "2026-12-26",
+      "n": 0,
+      "rating": null,
+      "tMean": null,
+      "tLow": null,
+      "tHigh": null,
+      "asOf": null,
+      "note": "No brokerage ratings or targets were found. Sharpely and Trendlyne both show no active coverage, and TipRanks has only AI-generated content.",
+      "sources": [
+        {
+          "name": "Sharpely",
+          "url": "https://sharpely.in/stocks/mbapl/forecast"
+        },
+        {
+          "name": "Trendlyne consensus",
+          "url": "https://trendlyne.com/equity/consensus-estimates/87744/MBAPL/madhya-bharat-agro-products-ltd/"
+        }
+      ]
+    },
+    "ZYDUSLIFE": {
+      "checked": "2026-12-26",
+      "n": 28,
+      "rating": "buy",
+      "tMean": 1245,
+      "tLow": 800,
+      "tHigh": 1457.48,
+      "asOf": "2026-12",
+      "brokers": "Jefferies",
+      "note": "Trendlyne shows 28 analysts with a consensus target of about Rs 1,245 as of late Dec 2026, a little below the current price. MarketScreener rates it Outperform from 29 analysts with targets from Rs 800 to about Rs 1,457; the low/high range comes from that late-Nov snapshot.",
+      "sources": [
+        {
+          "name": "Trendlyne consensus",
+          "url": "https://trendlyne.com/equity/consensus-estimates/229/ZYDUSLIFE/zydus-lifesciences-ltd/"
+        },
+        {
+          "name": "MarketScreener",
+          "url": "https://www.marketscreener.com/quote/stock/ZYDUS-LIFESCIENCES-LIMITE-34067618/consensus/"
+        }
+      ]
+    },
+    "SETL": {
+      "checked": "2026-12-26",
+      "n": 0,
+      "rating": null,
+      "tMean": null,
+      "tLow": null,
+      "tHigh": null,
+      "asOf": null,
+      "note": "No brokerage ratings or targets were found. Trendlyne and Sharpely both show no active analyst coverage.",
+      "sources": [
+        {
+          "name": "Trendlyne consensus",
+          "url": "https://trendlyne.com/equity/consensus-estimates/2898836/SETL/standard-engineering-technology-ltd"
+        },
+        {
+          "name": "Sharpely",
+          "url": "https://sharpely.in/stocks/sgltl/forecast"
+        }
+      ]
+    },
+    "TITAN": {
+      "checked": "2026-12-26",
+      "n": 34,
+      "rating": "buy",
+      "tMean": 5520,
+      "tLow": null,
+      "tHigh": null,
+      "asOf": "2026-12",
+      "brokers": "Nomura, Jefferies, Goldman Sachs, CLSA, ICICI Securities",
+      "note": "Trendlyne shows 34 analysts with a consensus target of Rs 5,520, about 16% above the current price. No published buy/hold split was available; the rating is Buy because the Nov 2026 calls visible on Investing.com (Nomura, Jefferies, Goldman Sachs, CLSA, ICICI Securities) are all Buy or Add, with targets from Rs 5,100 to 6,150.",
+      "sources": [
+        {
+          "name": "Trendlyne consensus",
+          "url": "https://trendlyne.com/equity/consensus-estimates/1403/TITAN/titan-company-ltd/"
+        },
+        {
+          "name": "Investing.com consensus",
+          "url": "https://ca.investing.com/equities/titan-industries-consensus-estimates"
+        },
+        {
+          "name": "TipRanks",
+          "url": "https://www.tipranks.com/stocks/IN:TITAN/forecast"
+        }
+      ]
+    },
+    "HARSHA": {
+      "checked": "2026-12-26",
+      "n": 4,
+      "rating": "strong_buy",
+      "tMean": 550.25,
+      "tLow": 495,
+      "tHigh": 659,
+      "asOf": "2026-11",
+      "note": "S&P Global consensus of 4 analysts (3 Strong Buy, 1 Buy as of Nov 2026) with an average target near Rs 550, about 8% above the current price.",
+      "sources": [
+        {
+          "name": "StockAnalysis (S&P Global)",
+          "url": "https://stockanalysis.com/quote/bom/543600/forecast/"
+        }
+      ]
+    },
+    "STARHEALTH": {
+      "checked": "2026-12-26",
+      "n": 21,
+      "rating": "buy",
+      "tMean": 655.59,
+      "tLow": 440,
+      "tHigh": 760,
+      "asOf": "2026-12",
+      "note": "MarketScreener's consensus of 21 analysts is Buy with an average target of about Rs 656, only around 2% above the price after the recent rally. S&P Global data from Oct showed most analysts at Buy or Strong Buy, with a couple at Sell; PL's Dec 2026 analyst-meet note was unrated.",
+      "sources": [
+        {
+          "name": "MarketScreener consensus",
+          "url": "https://www.marketscreener.com/quote/stock/STAR-HEALTH-AND-ALLIED-IN-130483733/consensus/"
+        },
+        {
+          "name": "StockAnalysis (S&P Global)",
+          "url": "https://stockanalysis.com/quote/nse/STARHEALTH/forecast/"
+        },
+        {
+          "name": "PL India analyst meet Dec 2026",
+          "url": "https://plindia.com/ResReport/STARHEAL-9-12-26-PL.pdf"
+        }
+      ]
+    },
+    "ALIVUS": {
+      "checked": "2026-12-26",
+      "n": 4,
+      "rating": "strong_buy",
+      "tMean": 1676,
+      "tLow": 1330,
+      "tHigh": 2060,
+      "asOf": "2026-11",
+      "note": "S&P Global consensus of 4 analysts, all Strong Buy through Nov 2026, with an average target of about Rs 1,676, roughly 12% above the current price.",
+      "sources": [
+        {
+          "name": "StockAnalysis (S&P Global)",
+          "url": "https://stockanalysis.com/quote/nse/ALIVUS/forecast/"
+        }
+      ]
+    },
+    "DPABHUSHAN": {
+      "checked": "2026-12-26",
+      "n": 0,
+      "rating": null,
+      "tMean": null,
+      "tLow": null,
+      "tHigh": null,
+      "asOf": null,
+      "note": "No broker coverage found; Sharpely and Alpha Spread both show no analyst ratings or targets.",
+      "sources": [
+        {
+          "name": "Sharpely",
+          "url": "https://sharpely.in/stocks/dpabhushan/forecast"
+        },
+        {
+          "name": "Alpha Spread",
+          "url": "https://www.alphaspread.com/security/nse/dpabhushan/analyst-estimates"
+        }
+      ]
+    },
+    "SOLARA": {
+      "checked": "2026-12-26",
+      "n": 0,
+      "rating": null,
+      "tMean": null,
+      "tLow": null,
+      "tHigh": null,
+      "asOf": null,
+      "note": "No usable current broker view. TradingView shows a single unnamed, undated analyst target that differs between its pages (Rs 566 vs Rs 300, both well below the price), so it was not counted; Trendlyne's last broker reports date from 2023 or earlier.",
+      "sources": [
+        {
+          "name": "TradingView (BSE)",
+          "url": "https://in.tradingview.com/symbols/BSE-SOLARA/forecast"
+        },
+        {
+          "name": "TradingView (NSE)",
+          "url": "https://uk.tradingview.com/symbols/NSE-SOLARA/forecast/"
+        },
+        {
+          "name": "Trendlyne research reports",
+          "url": "https://trendlyne.com/research-reports/stock/94298/SOLARA/solara-active-pharma-sciences-ltd"
+        }
+      ]
+    },
+    "VALIANT": {
+      "checked": "2026-12-26",
+      "n": 0,
+      "rating": null,
+      "tMean": null,
+      "tLow": null,
+      "tHigh": null,
+      "asOf": null,
+      "note": "No brokerage coverage found. Sharpely shows no active ratings or targets for the BSE listing, and Trendlyne has no research reports.",
+      "sources": [
+        {
+          "name": "Sharpely",
+          "url": "https://sharpely.in/stocks/526775-bom/forecast"
+        },
+        {
+          "name": "Trendlyne",
+          "url": "https://trendlyne.com/research-reports/post/VALIANT/3194/valiant-communications-ltd/"
+        }
+      ]
+    },
+    "SUDARSCHEM": {
+      "checked": "2026-12-26",
+      "n": 7,
+      "rating": "strong_buy",
+      "tMean": 1366,
+      "tLow": 1027,
+      "tHigh": 1550,
+      "asOf": "2026-11",
+      "brokers": "Anand Rathi, ICICI Direct",
+      "note": "S&P Global consensus of 7 analysts is Strong Buy (6 Strong Buy, 1 Sell), with an average target around Rs 1,366, roughly 17% above the price. Trendlyne's consensus target is similar at about Rs 1,366; the latest named note there is Anand Rathi Buy at Rs 1,450 (Aug 2026).",
+      "sources": [
+        {
+          "name": "StockAnalysis (S&P Global consensus)",
+          "url": "https://stockanalysis.com/quote/nse/SUDARSCHEM/forecast/"
+        },
+        {
+          "name": "Trendlyne",
+          "url": "https://trendlyne.com/research-reports/stock/1304/SUDARSCHEM/sudarshan-chemical-industries-ltd"
+        }
+      ]
+    },
+    "KALYANKJIL": {
+      "checked": "2026-12-26",
+      "n": 10,
+      "rating": "strong_buy",
+      "tMean": 828,
+      "tLow": null,
+      "tHigh": null,
+      "asOf": "2026-11",
+      "brokers": "ICICI Securities, Motilal Oswal, BOB Capital Markets",
+      "note": "Trendlyne's consensus from 10 analysts puts the target near Rs 828, about 15% above the price; the latest notes (Nov 2026) from ICICI Securities, Motilal Oswal and BOB Caps are all Buy at Rs 786-800. S&P Global's 10-analyst breakdown is 9 Strong Buy and 1 Hold, but its Rs 760 average target dates from around Sep 2026.",
+      "sources": [
+        {
+          "name": "Trendlyne consensus",
+          "url": "https://trendlyne.com/equity/consensus-estimates/447071/KALYANKJIL/kalyan-jewellers-india-ltd/"
+        },
+        {
+          "name": "Trendlyne research reports",
+          "url": "https://trendlyne.com/research-reports/stock/447071/KALYANKJIL/kalyan-jewellers-india-ltd"
+        },
+        {
+          "name": "StockAnalysis (S&P Global consensus)",
+          "url": "https://stockanalysis.com/quote/nse/KALYANKJIL/forecast/"
+        }
+      ]
+    },
+    "SUNPHARMA": {
+      "checked": "2026-12-26",
+      "n": 34,
+      "rating": "buy",
+      "tMean": 2109,
+      "tLow": 1770,
+      "tHigh": 2320,
+      "asOf": "2026-11",
+      "brokers": "ICICI Securities, Geojit, Motilal Oswal",
+      "note": "S&P Global consensus of 34 analysts is Buy (19 Strong Buy, 10 Buy, 1 Hold, 4 Sell/Strong Sell). The average target of about Rs 2,109 is roughly level with the current price.",
+      "sources": [
+        {
+          "name": "StockAnalysis (S&P Global consensus)",
+          "url": "https://stockanalysis.com/quote/nse/SUNPHARMA/forecast/"
+        }
+      ]
+    },
+    "EIMCOELECO": {
+      "checked": "2026-12-26",
+      "n": 1,
+      "rating": "strong_buy",
+      "tMean": 2106,
+      "tLow": null,
+      "tHigh": null,
+      "asOf": null,
+      "note": "Sharpely shows a single analyst at Strong Buy with a Rs 2,106 target, about 28% below the current price, but gives no date. Alpha Spread lists a similar consensus target (about Rs 2,148, range 2,127-2,211) without ratings; Trendlyne has no broker reports.",
+      "sources": [
+        {
+          "name": "Sharpely",
+          "url": "https://sharpely.in/stocks/eimcoeleco/forecast"
+        },
+        {
+          "name": "Alpha Spread",
+          "url": "https://www.alphaspread.com/security/nse/eimcoeleco/analyst-estimates"
+        },
+        {
+          "name": "Trendlyne",
+          "url": "https://trendlyne.com/research-reports/post/EIMCOELECO/364/eimco-elecon-india-ltd/"
+        }
+      ]
+    },
+    "KSHINTL": {
+      "checked": "2026-12-26",
+      "n": 1,
+      "rating": "buy",
+      "tMean": 1060,
+      "tLow": null,
+      "tHigh": null,
+      "asOf": "2026-10",
+      "note": "One analyst covers it, rated Buy with a Rs 1,060 target per Sharpely and Investing.com (in a 3-month window as of Oct 2026). The stock has since risen above that target; TipRanks and Trendlyne show no other coverage.",
+      "sources": [
+        {
+          "name": "Sharpely",
+          "url": "https://sharpely.in/stocks/kshintl/forecast"
+        },
+        {
+          "name": "Investing.com",
+          "url": "https://uk.investing.com/equities/ksh-international-ltd-consensus-estimates"
+        },
+        {
+          "name": "TipRanks",
+          "url": "https://www.tipranks.com/stocks/in:kshintl/forecast"
+        }
+      ]
+    },
+    "TEXINFRA": {
+      "checked": "2026-12-26",
+      "n": 0,
+      "rating": null,
+      "tMean": null,
+      "tLow": null,
+      "tHigh": null,
+      "asOf": null,
+      "note": "No brokerage coverage found. Sharpely shows no active ratings or targets, and Trendlyne lists no research reports.",
+      "sources": [
+        {
+          "name": "Sharpely",
+          "url": "https://sharpely.in/stocks/texinfra/forecast"
+        },
+        {
+          "name": "Trendlyne",
+          "url": "https://trendlyne.com/research-reports/post/TEXINFRA/1378/texmaco-infrastructure-holdings-ltd/"
+        }
+      ]
+    },
+    "MEDANTA": {
+      "checked": "2026-12-26",
+      "n": 21,
+      "rating": "strong_buy",
+      "tMean": 1679.38,
+      "tLow": 1510,
+      "tHigh": 1830,
+      "asOf": "2026-12",
+      "note": "TradingView shows 21 analysts with a Strong Buy consensus and an average target of about Rs 1,679, roughly 7% above the current price. The older S&P Global tally on StockAnalysis (19 analysts, mostly Strong Buy/Buy, avg Rs 1,599) points the same way.",
+      "sources": [
+        {
+          "name": "TradingView",
+          "url": "https://in.tradingview.com/symbols/NSE-MEDANTA/forecast"
+        },
+        {
+          "name": "StockAnalysis (S&P Global)",
+          "url": "https://stockanalysis.com/quote/nse/MEDANTA/forecast/"
+        }
+      ]
+    },
+    "ICICIBANK": {
+      "checked": "2026-12-26",
+      "n": 41,
+      "rating": "strong_buy",
+      "tMean": 1796.54,
+      "tLow": 1650,
+      "tHigh": 2100,
+      "asOf": "2026-12",
+      "note": "Every one of the 41 analysts in Investing.com's 3-month poll rates it Buy, and the average target of about Rs 1,797 implies around 10% upside. The S&P Global count on StockAnalysis is similar (42 analysts, 37 Strong Buy).",
+      "sources": [
+        {
+          "name": "Investing.com consensus",
+          "url": "https://ng.investing.com/equities/icici-bank-ltd-consensus-estimates"
+        },
+        {
+          "name": "StockAnalysis (S&P Global)",
+          "url": "https://stockanalysis.com/quote/nse/ICICIBANK/forecast/"
+        }
+      ]
+    },
+    "VADILALIND": {
+      "checked": "2026-12-26",
+      "n": 0,
+      "rating": null,
+      "tMean": null,
+      "tLow": null,
+      "tHigh": null,
+      "asOf": null,
+      "note": "No current brokerage coverage. Sharpely and Alpha Spread show no ratings or targets, and Trendlyne's only broker reports are from 2016-2017.",
+      "sources": [
+        {
+          "name": "Sharpely",
+          "url": "https://sharpely.in/stocks/vadilalind/forecast"
+        },
+        {
+          "name": "Alpha Spread",
+          "url": "https://www.alphaspread.com/security/nse/vadilalind/analyst-estimates"
+        },
+        {
+          "name": "Trendlyne research reports",
+          "url": "https://trendlyne.com/research-reports/stock/1462/VADILALIND/vadilal-industries-ltd"
+        }
+      ]
+    },
+    "TORNTPHARM": {
+      "checked": "2026-12-26",
+      "n": 28,
+      "rating": "buy",
+      "tMean": 5472.79,
+      "tLow": 4545,
+      "tHigh": 6478,
+      "asOf": "2026-11",
+      "note": "MarketScreener and S&P Global both have 28 analysts at Buy (16 Strong Buy, 7 Buy, 4 Hold, 1 Sell), with an average target of about Rs 5,473. That is roughly 7% above the current price.",
+      "sources": [
+        {
+          "name": "MarketScreener consensus",
+          "url": "https://in.marketscreener.com/quote/stock/TORRENT-PHARMACEUTICALS-L-6493365/consensus/"
+        },
+        {
+          "name": "StockAnalysis (S&P Global)",
+          "url": "https://stockanalysis.com/quote/nse/TORNTPHARM/forecast/"
+        }
+      ]
+    },
+    "GALAPREC": {
+      "checked": "2026-12-26",
+      "n": 0,
+      "rating": null,
+      "tMean": null,
+      "tLow": null,
+      "tHigh": null,
+      "asOf": null,
+      "note": "No current broker coverage found. Trendlyne lists only 2024 IPO notes (IDBI Capital, Prabhudas Lilladher) without targets, and Sharpely reports no active analyst recommendations.",
+      "sources": [
+        {
+          "name": "Trendlyne research reports",
+          "url": "https://trendlyne.com/research-reports/stock/2588225/GALAPREC/gala-precision-engineering-ltd/"
+        },
+        {
+          "name": "Trendlyne consensus",
+          "url": "https://trendlyne.com/equity/consensus-estimates/2588225/GALAPREC/gala-precision-engineering-ltd"
+        },
+        {
+          "name": "Sharpely",
+          "url": "https://sharpely.in/stocks/galaprec/forecast"
+        }
+      ]
+    },
+    "MINDACORP": {
+      "checked": "2026-12-26",
+      "n": 9,
+      "rating": "strong_buy",
+      "tMean": 813,
+      "tLow": null,
+      "tHigh": null,
+      "asOf": "2026-11",
+      "brokers": "Axis Direct, Emkay, Geojit BNP Paribas, Deven Choksey",
+      "note": "Trendlyne's 9-analyst consensus target is about 813, roughly where the stock trades now; every recent report is a Buy (Axis Direct 815 and Emkay 900 in Nov 2026). S&P Global's August data showed 6 Strong Buy and 2 Buy with an older 675-860 range, so no current range is set.",
+      "sources": [
+        {
+          "name": "Trendlyne consensus",
+          "url": "https://trendlyne.com/equity/consensus-estimates/863/MINDACORP/minda-corporation-ltd/"
+        },
+        {
+          "name": "Trendlyne research reports",
+          "url": "https://trendlyne.com/research-reports/stock/863/MINDACORP/minda-corporation-ltd/"
+        },
+        {
+          "name": "StockAnalysis (S&P Global)",
+          "url": "https://stockanalysis.com/quote/nse/MINDACORP/forecast/"
+        }
+      ]
+    },
+    "CEMPRO": {
+      "checked": "2026-12-26",
+      "n": 5,
+      "rating": "strong_buy",
+      "tMean": 1543,
+      "tLow": 1459,
+      "tHigh": 1700,
+      "asOf": "2026-11",
+      "brokers": "ICICI Securities",
+      "note": "All 5 analysts in the S&P Global poll rate it Strong Buy; Trendlyne's consensus target is about 1,543, roughly 11% above the current price. The newest named report is ICICI Securities' Buy at 1,550 (Nov 2026).",
+      "sources": [
+        {
+          "name": "Trendlyne consensus",
+          "url": "https://trendlyne.com/equity/consensus-estimates/648/CEMPRO/cemindia-projects-ltd/"
+        },
+        {
+          "name": "Trendlyne research reports",
+          "url": "https://trendlyne.com/research-reports/post/CEMPRO/648/cemindia-projects-ltd/"
+        },
+        {
+          "name": "StockAnalysis (S&P Global)",
+          "url": "https://stockanalysis.com/quote/nse/CEMPRO/forecast/"
+        }
+      ]
+    },
+    "JUBLPHARMA": {
+      "checked": "2026-12-26",
+      "n": 3,
+      "rating": "buy",
+      "tMean": 1296,
+      "tLow": 1261,
+      "tHigh": 1327,
+      "asOf": "2026-12",
+      "brokers": "Nuvama, Nirmal Bang, ICICI Direct",
+      "note": "TradingView shows 3 analysts with ratings in the last three months, averaging 1,296 (1,261-1,327), about 10% above the price. Named views are Buys (Nuvama 1,300 and Nirmal Bang 1,175 after May 2026 cuts), though S&P Global's August data had a 1 Strong Buy / 1 Sell split.",
+      "sources": [
+        {
+          "name": "TradingView forecast",
+          "url": "https://in.tradingview.com/symbols/NSE-JUBLPHARMA/forecast"
+        },
+        {
+          "name": "Trendlyne research reports",
+          "url": "https://trendlyne.com/research-reports/stock/700/JUBLPHARMA/jubilant-pharmova-ltd"
+        },
+        {
+          "name": "StockAnalysis (S&P Global)",
+          "url": "https://stockanalysis.com/quote/nse/JUBLPHARMA/forecast/"
+        },
+        {
+          "name": "Multibagg (target cuts, May 2026)",
+          "url": "https://www.multibagg.ai/market-pulse/articles/jubilant-pharmova-target-cut-2026-cmpjv4u4np4bzr20j0chjxemk"
+        }
+      ]
+    },
+    "VIJAYA": {
+      "checked": "2026-12-26",
+      "n": 9,
+      "rating": "strong_buy",
+      "tMean": 1630,
+      "tLow": 1445,
+      "tHigh": 1855,
+      "asOf": "2026-10",
+      "brokers": "Axis Direct, ICICI Securities, Emkay",
+      "note": "Nine analysts, mostly Strong Buy (7 SB, 1 Buy, 1 Hold per S&P Global); Trendlyne's consensus target of about 1,630 is only slightly above the price. Recent named calls are Buys from Axis Direct (1,730, Oct 2026), ICICI Securities (1,600) and Emkay (1,400).",
+      "sources": [
+        {
+          "name": "Trendlyne consensus",
+          "url": "https://trendlyne.com/equity/consensus-estimates/644314/VIJAYA/vijaya-diagnostic-centre-ltd"
+        },
+        {
+          "name": "Trendlyne research reports",
+          "url": "https://trendlyne.com/research-reports/stock/644314/VIJAYA/vijaya-diagnostic-centre-ltd"
+        },
+        {
+          "name": "StockAnalysis (S&P Global)",
+          "url": "https://stockanalysis.com/quote/nse/VIJAYA/forecast/"
+        }
+      ]
+    },
+    "JAYNECOIND": {
+      "checked": "2026-12-26",
+      "n": 1,
+      "rating": "buy",
+      "tMean": 124,
+      "tLow": null,
+      "tHigh": null,
+      "asOf": "2026-05",
+      "brokers": "Bajaj Broking",
+      "note": "The only view found is Bajaj Broking's research-desk 'high conviction' pick from May 2026, with a 124 target based on FY28 EV/EBITDA. Trendlyne and Sharpely show no other analyst coverage.",
+      "sources": [
+        {
+          "name": "Bajaj Broking",
+          "url": "https://www.bajajbroking.in/share-market-news/bajaj-broking-research-desks-high-conviction-mtf-pick-jayaswal-neco-industries-targets-18-percent-upside"
+        },
+        {
+          "name": "Trendlyne research reports",
+          "url": "https://trendlyne.com/research-reports/post/JAYNECOIND/663/jayaswal-neco-industries-ltd"
+        },
+        {
+          "name": "Sharpely",
+          "url": "https://sharpely.in/stocks/jaynecoind/forecast"
+        }
+      ]
+    },
+    "VENUSPIPES": {
+      "checked": "2026-12-26",
+      "n": 6,
+      "rating": "strong_buy",
+      "tMean": 2347,
+      "tLow": 1930,
+      "tHigh": 3000,
+      "asOf": "2026-11",
+      "brokers": "ICICI Direct",
+      "note": "All 6 analysts in S&P Global's November poll rate it Strong Buy, with an average target near 2,347, about 30% above the price. ICICI Direct reiterated Buy at 2,340 in Nov 2026.",
+      "sources": [
+        {
+          "name": "StockAnalysis (S&P Global)",
+          "url": "https://stockanalysis.com/quote/nse/VENUSPIPES/forecast/"
+        },
+        {
+          "name": "Trendlyne research reports",
+          "url": "https://trendlyne.com/research-reports/stock/877861/VENUSPIPES/venus-pipes-tubes-ltd"
         }
       ]
     }
